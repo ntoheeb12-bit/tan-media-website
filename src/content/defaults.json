@@ -1,0 +1,2051 @@
+{
+  "settings": {
+    "brand": "Tan Media",
+    "founder": "Toheeb Alade Nurudeen",
+    "alias": "The Tan",
+    "title": "The Digital Architect",
+    "heroHeadline": "We build the website and the system that turns visitors into customers.",
+    "heroText": "Websites, online stores, automation, AI, email and video for service businesses, local professionals and product brands.",
+    "footerText": "Tan Media designs, redesigns and manages websites, and builds the automation, AI and marketing behind them.",
+    "email": "ntoheeb12@gmail.com",
+    "whatsapp": "2349132458669",
+    "calendarUrl": "https://link.msgsndr.com/widget/booking/weFyj9ViRtGSQpobPKBB",
+    "formUrl": "https://link.msgsndr.com/widget/form/nySIMYijienfRCsrLuDa",
+    "linkedin": "https://www.linkedin.com/in/toheeb-alade-n-/",
+    "upwork": "https://www.upwork.com/freelancers/~01f2bf00259e928b1b",
+    "instagram": "https://www.instagram.com/tanmediahq/",
+    "x": "https://x.com/ntoheeb12",
+    "showPlaceholders": true,
+    "portrait": "/brand/toheeb.webp",
+    "technologies": [
+      "GoHighLevel",
+      "n8n",
+      "Make",
+      "Zapier",
+      "Systeme.io",
+      "Stripe",
+      "Shopify",
+      "WordPress",
+      "Wix",
+      "Netlify",
+      "Vercel",
+      "VS Code",
+      "GitHub",
+      "Git",
+      "SQL",
+      "Supabase",
+      "Claude",
+      "ChatGPT",
+      "Cursor",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Python",
+      "Figma",
+      "Apify",
+      "Firecrawl",
+      "Google Flow",
+      "Grok",
+      "Gemini"
+    ],
+    "aboutPhoto": "/brand/toheeb-desk.webp"
+  },
+  "services": [
+    {
+      "slug": "website-development",
+      "name": "Website design, redesign and management",
+      "pillar": "Build",
+      "lead": true,
+      "order": 1,
+      "visual": "website",
+      "enquiry": "A website",
+      "description": "We design new websites and repair or rebuild existing ones, including forms, bookings, payments, the back end and automation, then keep them looked after if you want.",
+      "problem": "I have no website, or the one I have looks poor, does not work properly or brings no enquiries.",
+      "receives": [
+        "A responsive website or redesign",
+        "Working forms, booking or payments",
+        "The back end and automations connected",
+        "A handover, or ongoing management"
+      ],
+      "tech": [
+        "GoHighLevel",
+        "Systeme.io",
+        "Stripe",
+        "API integrations"
+      ],
+      "projects": [
+        "full-funnel-client-acquisition"
+      ],
+      "short": "Websites and redesign",
+      "icon": "monitor",
+      "need": "I need a website, or mine needs fixing",
+      "tagline": "A new website, or your current one made to look right and work properly.",
+      "signs": [
+        "You do not have a website yet",
+        "Your site looks dated or is awkward on phones",
+        "Forms, booking or payments do not work properly",
+        "Nobody has time to keep the site updated"
+      ],
+      "offers": [
+        {
+          "icon": "monitor",
+          "title": "New websites",
+          "text": "A clear home for your business."
+        },
+        {
+          "icon": "refresh",
+          "title": "Website redesign",
+          "text": "Turn a weak or dated site into one you are proud to share."
+        },
+        {
+          "icon": "wrench",
+          "title": "Fixing what is broken",
+          "text": "Forms, layouts, speed and links that do not work."
+        },
+        {
+          "icon": "database",
+          "title": "Back end and automation",
+          "text": "Accounts, data, bookings and follow-up behind the pages."
+        },
+        {
+          "icon": "pointer",
+          "title": "Landing pages",
+          "text": "One focused page for one offer."
+        },
+        {
+          "icon": "calendar",
+          "title": "Ongoing management",
+          "text": "Updates, changes and checks every month."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Tell us about your business",
+          "text": "What you sell, who buys it and what the site should achieve."
+        },
+        {
+          "title": "See the plan",
+          "text": "We agree the pages, the message and the look before building."
+        },
+        {
+          "title": "Review as we build",
+          "text": "You see progress and tell us what to change."
+        },
+        {
+          "title": "Go live",
+          "text": "We launch and show you how to manage it."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Do I need to know anything technical?",
+          "answer": "No. Tell us about your business in your own words and we handle the technical side."
+        },
+        {
+          "question": "I do not have text or photos yet. Is that a problem?",
+          "answer": "No. We agree who prepares what at the planning stage."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "A clear, fast site built around the one action you want visitors to take, with the forms, booking and back end working behind it.",
+      "outcome": "A site you can send people to with confidence, where enquiries reach you.",
+      "check": [
+        {
+          "question": "Does your site look good on a phone?",
+          "fix": "Make it work properly on phones"
+        },
+        {
+          "question": "Can a visitor tell what you do within a few seconds?",
+          "fix": "Rewrite the top of the home page"
+        },
+        {
+          "question": "Do your forms and booking reach you every time?",
+          "fix": "Repair forms and booking"
+        },
+        {
+          "question": "Can you update it without trouble?",
+          "fix": "Make updates simple, or let us manage it"
+        },
+        {
+          "question": "Has it brought you an enquiry recently?",
+          "fix": "Add a clear next step on every page"
+        }
+      ]
+    },
+    {
+      "slug": "ai-automation",
+      "name": "AI automation and business systems",
+      "pillar": "Automate",
+      "lead": true,
+      "order": 2,
+      "visual": "automation",
+      "enquiry": "Automating routine work",
+      "description": "We connect your forms, email, calendar, payments and customer list so information moves on its own and reminders go out on time.",
+      "problem": "I copy details between apps, chase people by hand and rely on memory.",
+      "receives": [
+        "A map of the workflow before we build",
+        "Working, tested automations",
+        "Plain-language notes on how it runs",
+        "A walkthrough for your team"
+      ],
+      "tech": [
+        "n8n",
+        "Make",
+        "Zapier",
+        "GoHighLevel"
+      ],
+      "projects": [
+        "n8n-ai-lead-automation",
+        "gohighlevel-lead-capture"
+      ],
+      "short": "Automation",
+      "icon": "workflow",
+      "need": "I repeat the same tasks every day",
+      "tagline": "Let the routine work run by itself.",
+      "signs": [
+        "You type the same details into more than one app",
+        "Follow-ups get forgotten when you are busy",
+        "Booking a call takes several messages",
+        "New clients are onboarded differently every time"
+      ],
+      "offers": [
+        {
+          "icon": "send",
+          "title": "Automatic follow-up",
+          "text": "Emails and messages that go out at the right moment."
+        },
+        {
+          "icon": "calendar",
+          "title": "Appointment booking",
+          "text": "People pick a time; you get the booking and they get reminders."
+        },
+        {
+          "icon": "users",
+          "title": "Client onboarding",
+          "text": "Welcome, forms and next steps sent in the same order every time."
+        },
+        {
+          "icon": "database",
+          "title": "Data handling",
+          "text": "Details sorted and saved where you need them."
+        },
+        {
+          "icon": "plug",
+          "title": "Connecting your tools",
+          "text": "Apps that pass information to each other."
+        },
+        {
+          "icon": "workflow",
+          "title": "Custom workflows",
+          "text": "Your own process, mapped and automated."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Walk us through a task",
+          "text": "Show us how you do it today."
+        },
+        {
+          "title": "We draw it",
+          "text": "You get a simple map of the new flow to approve."
+        },
+        {
+          "title": "We build and test",
+          "text": "We try it with realistic examples."
+        },
+        {
+          "title": "Handover",
+          "text": "You get plain notes and a walkthrough."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Do I have to change the apps I use?",
+          "answer": "Usually not. We first check whether they can be connected."
+        },
+        {
+          "question": "What if something changes later?",
+          "answer": "The flow can be adjusted. We can agree ongoing support."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "We map the task, then connect your tools so information and reminders move by themselves.",
+      "outcome": "Less copying and chasing, and a process that runs the same way each time.",
+      "check": [
+        {
+          "question": "Do new enquiries get saved automatically?",
+          "fix": "Capture every enquiry in one place"
+        },
+        {
+          "question": "Does a reply go out without you typing it?",
+          "fix": "Send an automatic first reply"
+        },
+        {
+          "question": "Can people book without messaging back and forth?",
+          "fix": "Add self-booking with reminders"
+        },
+        {
+          "question": "Is each new client onboarded the same way?",
+          "fix": "Automate onboarding"
+        },
+        {
+          "question": "Do your main apps share data?",
+          "fix": "Connect your tools"
+        }
+      ]
+    },
+    {
+      "slug": "ai-solutions",
+      "name": "AI solutions",
+      "pillar": "Automate",
+      "lead": true,
+      "order": 3,
+      "visual": "assistant",
+      "enquiry": "AI help inside my business",
+      "description": "We add AI steps to the tools you already use, for example to understand a new enquiry, rate how ready it is and prepare a reply.",
+      "problem": "Someone reads, sorts and answers every enquiry by hand.",
+      "receives": [
+        "A clear view of where AI helps and where it does not",
+        "An AI step built into your workflow",
+        "Rules for when a person takes over",
+        "Testing with realistic examples"
+      ],
+      "tech": [
+        "n8n",
+        "AI APIs",
+        "GoHighLevel"
+      ],
+      "projects": [
+        "n8n-ai-lead-automation"
+      ],
+      "short": "AI assistants and tools",
+      "icon": "sparkles",
+      "need": "I want AI to help with enquiries",
+      "tagline": "Practical AI that reads, sorts and drafts, so you can decide faster.",
+      "signs": [
+        "Enquiries pile up before anyone reads them",
+        "Good leads get the same attention as poor ones",
+        "You write similar replies again and again",
+        "You want to use AI but do not know where it helps"
+      ],
+      "offers": [
+        {
+          "icon": "filter",
+          "title": "Lead sorting",
+          "text": "Each enquiry is read and grouped by what the person needs."
+        },
+        {
+          "icon": "gauge",
+          "title": "Lead qualification",
+          "text": "Promising leads are flagged so you reply to them first."
+        },
+        {
+          "icon": "message",
+          "title": "Assisted follow-up",
+          "text": "Draft replies and follow-ups based on the enquiry."
+        },
+        {
+          "icon": "plug",
+          "title": "AI in your existing tools",
+          "text": "AI connected to your CRM, forms and workflows."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Pick one job",
+          "text": "We choose a task where AI can save real time."
+        },
+        {
+          "title": "Set the rules",
+          "text": "What AI may do, and when a person takes over."
+        },
+        {
+          "title": "Test with real examples",
+          "text": "We check the answers before it is used."
+        },
+        {
+          "title": "Switch on and review",
+          "text": "We watch how it behaves and adjust."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Will AI talk to my customers without me?",
+          "answer": "Only if you want that. We agree when a person must check or take over."
+        },
+        {
+          "question": "Is AI right for my business?",
+          "answer": "Sometimes a simple automation is enough. We will say so if it is."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "An AI step inside your existing tools, with clear rules and a person in charge.",
+      "outcome": "Enquiries sorted and drafts ready, so you spend your time deciding instead of typing.",
+      "check": [
+        {
+          "question": "Do you know which enquiry to answer first?",
+          "fix": "Score and sort enquiries"
+        },
+        {
+          "question": "Can common questions be answered quickly?",
+          "fix": "Prepare assisted replies"
+        },
+        {
+          "question": "Is your customer information organised?",
+          "fix": "Tidy your data before adding AI"
+        },
+        {
+          "question": "Have you written down when a person must step in?",
+          "fix": "Set handover rules"
+        },
+        {
+          "question": "Are you free of repetitive reading and typing?",
+          "fix": "Let AI do the first pass"
+        }
+      ]
+    },
+    {
+      "slug": "sales-funnels-crm",
+      "name": "Sales funnels and CRM",
+      "pillar": "Create and Grow",
+      "lead": false,
+      "order": 4,
+      "visual": "pipeline",
+      "enquiry": "Sales funnel and customer list (CRM)",
+      "description": "We build the pages that turn visitors into leads, and a customer list (a CRM) that shows where each person is and what happens next.",
+      "problem": "People show interest, then go quiet, and I cannot see who to follow up.",
+      "receives": [
+        "Funnel pages and forms",
+        "A configured pipeline",
+        "Follow-up sequences",
+        "A walkthrough of daily use"
+      ],
+      "tech": [
+        "GoHighLevel",
+        "Systeme.io",
+        "Stripe"
+      ],
+      "projects": [
+        "full-funnel-client-acquisition",
+        "gohighlevel-sales-funnel",
+        "gohighlevel-lead-capture"
+      ],
+      "short": "Sales funnels and customer list",
+      "icon": "filter",
+      "need": "I am losing potential customers",
+      "tagline": "A clear path from first visit to paying client.",
+      "signs": [
+        "Leads are spread across chats, inboxes and notebooks",
+        "You are not sure who is waiting for a reply",
+        "Interested people never book or buy",
+        "Selling depends on you remembering"
+      ],
+      "offers": [
+        {
+          "icon": "pointer",
+          "title": "Sales funnels",
+          "text": "A short series of pages that guides a visitor to act."
+        },
+        {
+          "icon": "users",
+          "title": "CRM setup",
+          "text": "One list of every contact and where they stand."
+        },
+        {
+          "icon": "gauge",
+          "title": "Lead qualification",
+          "text": "Simple questions that show who is ready."
+        },
+        {
+          "icon": "send",
+          "title": "Email nurturing",
+          "text": "Helpful messages that keep interest warm."
+        },
+        {
+          "icon": "calendar",
+          "title": "Booking",
+          "text": "A calendar inside the journey."
+        },
+        {
+          "icon": "wallet",
+          "title": "Checkout and onboarding",
+          "text": "Payment, agreement and welcome steps."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Map your sales path",
+          "text": "How people find you and how they buy."
+        },
+        {
+          "title": "Build the pages",
+          "text": "Offer, form and booking or checkout."
+        },
+        {
+          "title": "Set up follow-up",
+          "text": "Messages and pipeline stages."
+        },
+        {
+          "title": "Show you daily use",
+          "text": "So you know what to check each day."
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is a CRM?",
+          "answer": "A customer list that records who each person is, what they asked and what happens next."
+        },
+        {
+          "question": "What is a funnel?",
+          "answer": "A few pages that guide a visitor, step by step, to book or buy."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "Focused pages, one customer list and follow-up that starts the moment someone shows interest.",
+      "outcome": "You can see who is interested, what stage they are at and what happens next.",
+      "check": [
+        {
+          "question": "Do you have one list of all leads?",
+          "fix": "Set up a CRM"
+        },
+        {
+          "question": "Is there one page for your main offer?",
+          "fix": "Build a sales page"
+        },
+        {
+          "question": "Does every new lead get followed up?",
+          "fix": "Add follow-up sequences"
+        },
+        {
+          "question": "Can people book or pay online?",
+          "fix": "Add booking or checkout"
+        },
+        {
+          "question": "Do you know where leads drop off?",
+          "fix": "Track each pipeline stage"
+        }
+      ]
+    },
+    {
+      "slug": "shopify-ecommerce",
+      "name": "Shopify and online stores",
+      "pillar": "Build",
+      "lead": false,
+      "order": 5,
+      "visual": "store",
+      "enquiry": "Online store",
+      "description": "We set up Shopify stores from product pages to payments and order emails, or improve the one you already have.",
+      "problem": "I need a store, or mine loses people before they pay.",
+      "receives": [
+        "A working store ready for products",
+        "A tested path to checkout",
+        "Connected email and automation",
+        "Guidance on managing the store"
+      ],
+      "tech": [
+        "Shopify",
+        "Make",
+        "Zapier"
+      ],
+      "projects": [],
+      "short": "Online stores",
+      "icon": "bag",
+      "need": "I want to sell products online",
+      "tagline": "An online store that is easy to shop and easy to run.",
+      "signs": [
+        "You sell through direct messages and want a proper store",
+        "Customers add to cart and leave",
+        "Adding or changing products is a chore",
+        "Order and follow-up emails are missing"
+      ],
+      "offers": [
+        {
+          "icon": "bag",
+          "title": "New Shopify store",
+          "text": "Set up and ready for your products."
+        },
+        {
+          "icon": "refresh",
+          "title": "Store redesign",
+          "text": "Clearer pages and easier browsing."
+        },
+        {
+          "icon": "tag",
+          "title": "Product pages",
+          "text": "Photos, details and options laid out well."
+        },
+        {
+          "icon": "wallet",
+          "title": "Payments",
+          "text": "A tested way to check out."
+        },
+        {
+          "icon": "send",
+          "title": "Store emails",
+          "text": "Order updates and follow-ups."
+        },
+        {
+          "icon": "pointer",
+          "title": "Smoother buying",
+          "text": "Fewer steps between interest and purchase."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Your products and buyers",
+          "text": "What you sell and who buys it."
+        },
+        {
+          "title": "Design the store",
+          "text": "Layout and product pages for your approval."
+        },
+        {
+          "title": "Connect payments and email",
+          "text": "Then place test orders."
+        },
+        {
+          "title": "Launch and hand over",
+          "text": "We show you how to manage orders."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who adds the products?",
+          "answer": "We can set them up with you, and show you how to add more."
+        },
+        {
+          "question": "Can you improve a store I already have?",
+          "answer": "Yes. We look at it first and suggest what to change."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "A tidy store with clear product pages, tested checkout and the emails that follow an order.",
+      "outcome": "A store that is easier to shop and easier for you to run.",
+      "check": [
+        {
+          "question": "Can customers buy without messaging you?",
+          "fix": "Add a proper checkout"
+        },
+        {
+          "question": "Do product pages answer common questions?",
+          "fix": "Improve product pages"
+        },
+        {
+          "question": "Is checkout easy on a phone?",
+          "fix": "Simplify checkout"
+        },
+        {
+          "question": "Do you remind people who leave their cart?",
+          "fix": "Add cart reminders"
+        },
+        {
+          "question": "Can you add products yourself?",
+          "fix": "Set up simple product management"
+        }
+      ]
+    },
+    {
+      "slug": "digital-marketing",
+      "name": "Digital marketing",
+      "pillar": "Create and Grow",
+      "lead": false,
+      "order": 6,
+      "visual": "journey",
+      "enquiry": "Digital marketing",
+      "description": "We plan campaigns around one goal, build the pages and messages, and make sure every response can be followed up.",
+      "problem": "I post when I can, and I cannot tell what brings customers.",
+      "receives": [
+        "A plan tied to one clear goal",
+        "Campaign pages and messages",
+        "Follow-up set up behind them",
+        "A review of what to change next"
+      ],
+      "tech": [
+        "GoHighLevel",
+        "Systeme.io"
+      ],
+      "projects": [
+        "gohighlevel-sales-funnel"
+      ],
+      "short": "Marketing",
+      "icon": "megaphone",
+      "need": "I want more people to know my business",
+      "tagline": "Marketing that leads somewhere, with follow-up ready behind it.",
+      "signs": [
+        "Content goes out only when there is time",
+        "You get attention but few enquiries",
+        "Your message is different everywhere",
+        "You do not know what to try next"
+      ],
+      "offers": [
+        {
+          "icon": "compass",
+          "title": "Strategy",
+          "text": "One goal, one audience and a plan to reach them."
+        },
+        {
+          "icon": "megaphone",
+          "title": "Campaigns",
+          "text": "Messages and pages for a specific offer."
+        },
+        {
+          "icon": "inbox",
+          "title": "Lead generation",
+          "text": "A reason for the right people to share their details."
+        },
+        {
+          "icon": "send",
+          "title": "Marketing automation",
+          "text": "Follow-up that runs after someone responds."
+        },
+        {
+          "icon": "pen",
+          "title": "Positioning and copy",
+          "text": "Words that say what you do and why it matters."
+        },
+        {
+          "icon": "refresh",
+          "title": "Landing page improvement",
+          "text": "Make existing pages clearer."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Choose the goal",
+          "text": "What should happen as a result."
+        },
+        {
+          "title": "Plan the campaign",
+          "text": "Audience, message and channels."
+        },
+        {
+          "title": "Launch with follow-up",
+          "text": "Nothing that responds gets lost."
+        },
+        {
+          "title": "Review",
+          "text": "We see what to change next."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can you promise a number of sales?",
+          "answer": "No. We can promise a clear plan, honest reporting and follow-up that is in place."
+        },
+        {
+          "question": "Where will you post?",
+          "answer": "Wherever your customers already spend time. We agree this in the plan."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "One goal, a focused campaign and follow-up ready behind it.",
+      "outcome": "A plan you can repeat, and a clear view of what brings enquiries.",
+      "check": [
+        {
+          "question": "Do you have one clear goal this month?",
+          "fix": "Choose a single campaign goal"
+        },
+        {
+          "question": "Is your message the same everywhere?",
+          "fix": "Agree your positioning"
+        },
+        {
+          "question": "Do your posts lead to a page or offer?",
+          "fix": "Add a landing page"
+        },
+        {
+          "question": "Do you collect contact details?",
+          "fix": "Offer a reason to sign up"
+        },
+        {
+          "question": "Do you know what brought your last enquiry?",
+          "fix": "Track enquiry sources"
+        }
+      ]
+    },
+    {
+      "slug": "ai-video",
+      "name": "AI video and animation",
+      "pillar": "Create and Grow",
+      "lead": false,
+      "order": 7,
+      "visual": "video",
+      "enquiry": "Video production",
+      "description": "We turn ideas, products, books and lessons into AI-assisted video: storybooks and children's stories, cinematic scenes, product adverts, explainers, proposals and motion graphics, in 3D animated-film or anime and cartoon styles.",
+      "problem": "I need regular videos, but filming is slow and expensive.",
+      "receives": [
+        "Script and storyboard",
+        "Consistent characters and style",
+        "The finished video in agreed sizes",
+        "An agreed round of revisions"
+      ],
+      "tech": [
+        "Google Flow",
+        "Grok",
+        "ChatGPT"
+      ],
+      "projects": [],
+      "short": "Video and animation",
+      "icon": "video",
+      "need": "I need videos or animation",
+      "tagline": "From a script or story to a finished animated or promo video.",
+      "signs": [
+        "You have a story or book you want to see move",
+        "A product or idea is hard to explain in text",
+        "You need fresh adverts and social clips",
+        "Filming is too slow or costly"
+      ],
+      "offers": [
+        {
+          "icon": "book",
+          "title": "Children's stories",
+          "text": "Characters and scenes for young audiences."
+        },
+        {
+          "icon": "video",
+          "title": "Cinematic animation",
+          "text": "Story-driven scenes with mood and movement."
+        },
+        {
+          "icon": "bag",
+          "title": "Product adverts",
+          "text": "Short videos that show what you sell."
+        },
+        {
+          "icon": "message",
+          "title": "Explainers and lessons",
+          "text": "Make an idea easy to understand."
+        },
+        {
+          "icon": "pen",
+          "title": "Book to animation",
+          "text": "Turn chapters into scenes."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Proposals and motion graphics",
+          "text": "Moving pitches, titles and announcements."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Send your idea",
+          "text": "Script, story, product or rough notes, plus any references."
+        },
+        {
+          "title": "Approve the storyboard",
+          "text": "Characters, style and scenes before production."
+        },
+        {
+          "title": "We animate",
+          "text": "Visuals, voice, music and editing."
+        },
+        {
+          "title": "Revise and deliver",
+          "text": "In the sizes you need."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can it be in my language?",
+          "answer": "Tell us the language. We confirm voice options before starting."
+        },
+        {
+          "question": "What should I send?",
+          "answer": "A script or idea, the length, the style you like and examples."
+        },
+        {
+          "question": "Can I request changes?",
+          "answer": "Yes. Revisions are agreed before we start."
+        }
+      ],
+      "image": "",
+      "link": "",
+      "solution": "A planned story: script, storyboard, then AI-assisted production and editing.",
+      "outcome": "Finished videos that explain your idea and fit the platforms you use.",
+      "check": [
+        {
+          "question": "Do you have a script or clear idea?",
+          "fix": "We help write the script"
+        },
+        {
+          "question": "Do you know the style you like?",
+          "fix": "We suggest styles and references"
+        },
+        {
+          "question": "Do you know where it will be shown?",
+          "fix": "Choose video sizes"
+        },
+        {
+          "question": "Do you have character or brand details?",
+          "fix": "We design them with you"
+        },
+        {
+          "question": "Is your deadline at least a week or two away?",
+          "fix": "Agree a realistic scope"
+        }
+      ]
+    },
+    {
+      "slug": "email-sms-marketing",
+      "name": "Email and SMS marketing",
+      "short": "Email and SMS",
+      "icon": "mail",
+      "need": "I want people to come back and buy",
+      "tagline": "Messages that keep leads warm and bring past customers back.",
+      "description": "We plan, write and set up email and text sequences: welcome, follow-up, abandoned cart, review requests and win-back.",
+      "problem": "I collect contacts but rarely send them anything, so they forget me.",
+      "signs": [
+        "You have a contact list you do not use",
+        "New leads hear from you once, then nothing",
+        "Shoppers abandon their carts",
+        "Past customers do not return"
+      ],
+      "offers": [
+        {
+          "icon": "send",
+          "title": "Welcome sequences",
+          "text": "A warm first impression after sign-up."
+        },
+        {
+          "icon": "refresh",
+          "title": "Follow-up and win-back",
+          "text": "Bring quiet leads and past customers back."
+        },
+        {
+          "icon": "bag",
+          "title": "Store flows",
+          "text": "Abandoned cart, review and restock messages."
+        },
+        {
+          "icon": "pen",
+          "title": "Email copy and design",
+          "text": "Words and layouts people read."
+        },
+        {
+          "icon": "message",
+          "title": "SMS messages",
+          "text": "Short reminders for those who opted in."
+        },
+        {
+          "icon": "gauge",
+          "title": "Simple reporting",
+          "text": "What was opened, clicked and replied to."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Look at your list",
+          "text": "Who is on it and how they joined."
+        },
+        {
+          "title": "Plan the messages",
+          "text": "What goes out, when and why."
+        },
+        {
+          "title": "Write and build",
+          "text": "You approve the wording."
+        },
+        {
+          "title": "Switch on and improve",
+          "text": "We watch replies and adjust."
+        }
+      ],
+      "receives": [
+        "A message plan",
+        "Written and designed emails",
+        "Automations set up in your tool",
+        "A short guide to the results"
+      ],
+      "tech": [
+        "Klaviyo",
+        "GoHighLevel",
+        "Systeme.io"
+      ],
+      "questions": [
+        {
+          "question": "Do you work with my email tool?",
+          "answer": "Usually, yes. We check it first."
+        },
+        {
+          "question": "Can I text anyone?",
+          "answer": "Only people who agreed to receive messages. We set up opt-in and opt-out properly."
+        }
+      ],
+      "enquiry": "Email and SMS marketing",
+      "visual": "journey",
+      "order": 8,
+      "pillar": "Create and Grow",
+      "lead": false,
+      "projects": [],
+      "image": "",
+      "link": "",
+      "solution": "Sequences that send the right message at the right moment, automatically.",
+      "outcome": "Leads and customers keep hearing from you without you writing each time.",
+      "check": [
+        {
+          "question": "Do new contacts get a welcome message?",
+          "fix": "Add a welcome sequence"
+        },
+        {
+          "question": "Do you follow up quiet leads?",
+          "fix": "Add win-back messages"
+        },
+        {
+          "question": "Do you email at least monthly?",
+          "fix": "Set a sending plan"
+        },
+        {
+          "question": "Did your contacts agree to hear from you?",
+          "fix": "Set up proper opt-in"
+        },
+        {
+          "question": "Do you ask happy customers for reviews?",
+          "fix": "Automate review requests"
+        }
+      ]
+    },
+    {
+      "slug": "seo-aeo",
+      "name": "SEO and AI search (AEO)",
+      "short": "Google and AI search",
+      "icon": "search",
+      "need": "People cannot find me on Google",
+      "tagline": "Help people find you on Google and in AI answers.",
+      "description": "We improve your pages, business profile and content so search engines and AI assistants can understand what you offer and where.",
+      "problem": "When people search for what I do, they find someone else.",
+      "signs": [
+        "Your business is hard to find by name or service",
+        "Your pages have no clear titles or answers",
+        "Your Google Business Profile is incomplete",
+        "AI assistants say little or nothing about you"
+      ],
+      "offers": [
+        {
+          "icon": "search",
+          "title": "Keyword and question research",
+          "text": "What your customers actually ask."
+        },
+        {
+          "icon": "monitor",
+          "title": "On-page fixes",
+          "text": "Titles, headings, structure and speed."
+        },
+        {
+          "icon": "compass",
+          "title": "Local search",
+          "text": "Business profile and local details."
+        },
+        {
+          "icon": "message",
+          "title": "Answer content (AEO)",
+          "text": "Clear answers that AI tools can quote."
+        },
+        {
+          "icon": "code",
+          "title": "Technical setup",
+          "text": "Sitemaps, structured data and indexing."
+        },
+        {
+          "icon": "gauge",
+          "title": "Progress checks",
+          "text": "Which pages get seen and clicked."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Check where you stand",
+          "text": "What is found today."
+        },
+        {
+          "title": "Fix the basics",
+          "text": "Pages, profile and technical setup."
+        },
+        {
+          "title": "Add useful answers",
+          "text": "Content built on real questions."
+        },
+        {
+          "title": "Review monthly",
+          "text": "Keep what works."
+        }
+      ],
+      "receives": [
+        "A plain-language findings list",
+        "Fixed page titles and structure",
+        "Profile and structured data setup",
+        "A content plan"
+      ],
+      "tech": [
+        "Google Search Console",
+        "Google Business Profile"
+      ],
+      "questions": [
+        {
+          "question": "Can you promise first place on Google?",
+          "answer": "No one can honestly promise that. We fix what holds you back and show you the changes."
+        },
+        {
+          "question": "What is AEO?",
+          "answer": "Answer engine optimisation: making your answers easy for AI assistants to find and quote."
+        }
+      ],
+      "enquiry": "SEO and AI search",
+      "visual": "search",
+      "order": 9,
+      "pillar": "Create and Grow",
+      "lead": false,
+      "projects": [],
+      "image": "",
+      "link": "",
+      "solution": "Fix the pages and profile, then publish clear answers to real customer questions.",
+      "outcome": "Search engines and AI tools can understand who you help, what you do and where.",
+      "check": [
+        {
+          "question": "Does your business appear when you search its name?",
+          "fix": "Get indexed and set up your profile"
+        },
+        {
+          "question": "Is your Google Business Profile complete?",
+          "fix": "Complete your profile"
+        },
+        {
+          "question": "Does each service have its own page?",
+          "fix": "Create service pages"
+        },
+        {
+          "question": "Do your pages answer common questions?",
+          "fix": "Add answer content"
+        },
+        {
+          "question": "Do you know which searches bring visitors?",
+          "fix": "Set up Search Console"
+        }
+      ]
+    },
+    {
+      "slug": "website-care",
+      "name": "Website care and management",
+      "short": "Website care",
+      "icon": "wrench",
+      "need": "I need someone to manage my website",
+      "tagline": "Updates, fixes and improvements, handled for you every month.",
+      "description": "Continued management for websites, stores and automations, whether we built them or not.",
+      "problem": "Small changes pile up, things break quietly and I have no one to call.",
+      "signs": [
+        "Changes wait for weeks",
+        "A form or link broke and you found out late",
+        "Plugins or content are out of date",
+        "You want one person responsible"
+      ],
+      "offers": [
+        {
+          "icon": "pen",
+          "title": "Content updates",
+          "text": "New text, photos, offers and pages."
+        },
+        {
+          "icon": "wrench",
+          "title": "Fixes",
+          "text": "Broken layouts, forms and links."
+        },
+        {
+          "icon": "check",
+          "title": "Regular checks",
+          "text": "We test the key actions on your site."
+        },
+        {
+          "icon": "database",
+          "title": "Backups",
+          "text": "Copies kept so work is not lost."
+        },
+        {
+          "icon": "workflow",
+          "title": "Automation upkeep",
+          "text": "Flows watched and adjusted."
+        },
+        {
+          "icon": "gauge",
+          "title": "Monthly summary",
+          "text": "What changed and what to do next."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Review your site",
+          "text": "What you have and what worries you."
+        },
+        {
+          "title": "Agree a plan",
+          "text": "What is included each month."
+        },
+        {
+          "title": "We look after it",
+          "text": "Send requests in plain words."
+        },
+        {
+          "title": "Monthly update",
+          "text": "You know what was done."
+        }
+      ],
+      "receives": [
+        "An agreed monthly scope",
+        "Updates and fixes",
+        "Routine checks",
+        "A short monthly report"
+      ],
+      "tech": [
+        "WordPress",
+        "Wix",
+        "Netlify",
+        "GoHighLevel"
+      ],
+      "questions": [
+        {
+          "question": "Did you have to build my site?",
+          "answer": "No. We can look after an existing one after checking it."
+        },
+        {
+          "question": "Is it a fixed price?",
+          "answer": "The price follows the scope we agree."
+        }
+      ],
+      "enquiry": "Website care and management",
+      "visual": "care",
+      "order": 10,
+      "pillar": "Build",
+      "lead": false,
+      "projects": [],
+      "image": "",
+      "link": "",
+      "solution": "One person responsible, with regular checks and quick changes.",
+      "outcome": "A site that stays current and problems that get caught early.",
+      "check": [
+        {
+          "question": "Was your site updated in the last month?",
+          "fix": "Schedule regular updates"
+        },
+        {
+          "question": "Do you have a recent backup?",
+          "fix": "Set up backups"
+        },
+        {
+          "question": "Have you tested your contact form lately?",
+          "fix": "Add routine checks"
+        },
+        {
+          "question": "Do you know who to call if it breaks?",
+          "fix": "Name a responsible person"
+        },
+        {
+          "question": "Are your prices and offers current?",
+          "fix": "Refresh the content"
+        }
+      ]
+    },
+    {
+      "slug": "copywriting",
+      "name": "Copywriting",
+      "short": "Copywriting",
+      "icon": "pen",
+      "need": "I do not know what to say to sell",
+      "tagline": "Clear words for your pages, emails and adverts.",
+      "description": "We write website copy, sales pages, email sequences and video scripts that explain your offer in your customer's language.",
+      "problem": "I know my work is good, but I struggle to explain it.",
+      "signs": [
+        "Visitors ask what you actually do",
+        "Your pages sound like everyone else",
+        "You put off writing emails",
+        "Your offer is hard to explain quickly"
+      ],
+      "offers": [
+        {
+          "icon": "monitor",
+          "title": "Website copy",
+          "text": "Pages that explain and persuade."
+        },
+        {
+          "icon": "pointer",
+          "title": "Sales and landing pages",
+          "text": "One offer, one clear action."
+        },
+        {
+          "icon": "mail",
+          "title": "Email sequences",
+          "text": "Messages with a purpose."
+        },
+        {
+          "icon": "video",
+          "title": "Video scripts",
+          "text": "Hooks and storylines."
+        },
+        {
+          "icon": "megaphone",
+          "title": "Advert copy",
+          "text": "Short lines that earn the click."
+        },
+        {
+          "icon": "compass",
+          "title": "Messaging guide",
+          "text": "The words to use everywhere."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Learn your customer",
+          "text": "Their problem and their words."
+        },
+        {
+          "title": "Outline",
+          "text": "The structure for approval."
+        },
+        {
+          "title": "Write",
+          "text": "A full draft."
+        },
+        {
+          "title": "Refine",
+          "text": "An agreed round of changes."
+        }
+      ],
+      "receives": [
+        "A short messaging brief",
+        "Finished copy",
+        "Headline options",
+        "A round of revisions"
+      ],
+      "tech": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "questions": [
+        {
+          "question": "Do you write with AI?",
+          "answer": "AI can help with research and drafts. A person shapes and checks the result."
+        },
+        {
+          "question": "Who supplies the facts?",
+          "answer": "You do. We never invent results or testimonials."
+        }
+      ],
+      "enquiry": "Copywriting",
+      "visual": "copy",
+      "order": 11,
+      "pillar": "Create and Grow",
+      "lead": false,
+      "projects": [],
+      "image": "",
+      "link": "",
+      "solution": "Research your customer, then write around their problem and your proof.",
+      "outcome": "Pages and messages that say plainly what you do and what to do next.",
+      "check": [
+        {
+          "question": "Can you describe your offer in one sentence?",
+          "fix": "Write a one-line offer"
+        },
+        {
+          "question": "Do your pages use customers' words?",
+          "fix": "Research customer language"
+        },
+        {
+          "question": "Is there one clear action per page?",
+          "fix": "Sharpen calls to action"
+        },
+        {
+          "question": "Is your proof real and visible?",
+          "fix": "Show genuine evidence"
+        },
+        {
+          "question": "Do you have emails ready to send?",
+          "fix": "Write a sequence"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "full-funnel-client-acquisition",
+      "title": "Full-Funnel Client Acquisition System",
+      "label": "Flagship system",
+      "featured": true,
+      "order": 1,
+      "categories": [
+        "Funnels and CRM",
+        "AI Automation"
+      ],
+      "summary": "An end-to-end GoHighLevel system connecting lead capture, investor profiling, webinar registration, CRM, automated follow-up, checkout, payments and client onboarding.",
+      "image": "/work/full-funnel.webp",
+      "gallery": [],
+      "tech": [
+        "GoHighLevel",
+        "Stripe"
+      ],
+      "flow": [
+        "Landing page",
+        "Investor DNA assessment",
+        "Profile result",
+        "Webinar registration",
+        "Webinar",
+        "Offer",
+        "Program selection",
+        "Checkout",
+        "Agreement",
+        "Payment",
+        "CRM update",
+        "Onboarding"
+      ],
+      "features": [
+        "Assessment that profiles each investor",
+        "Webinar registration and follow-up",
+        "Checkout, agreement and payment",
+        "CRM updates and client onboarding"
+      ]
+    },
+    {
+      "slug": "gohighlevel-lead-capture",
+      "title": "GoHighLevel Lead Capture and Follow-Up System",
+      "label": "Workflow automation",
+      "order": 2,
+      "categories": [
+        "Funnels and CRM",
+        "AI Automation"
+      ],
+      "summary": "A lead management build that captures each enquiry, organises it in the CRM, follows up automatically and moves the prospect towards a booked appointment.",
+      "image": "/work/lead-capture.webp",
+      "gallery": [],
+      "tech": [
+        "GoHighLevel"
+      ],
+      "flow": [
+        "Enquiry",
+        "CRM record",
+        "Automated follow-up",
+        "Booked appointment"
+      ],
+      "features": [
+        "Enquiry capture",
+        "Contact organisation in pipeline stages",
+        "Automatic follow-up",
+        "Appointment booking"
+      ]
+    },
+    {
+      "slug": "gohighlevel-sales-funnel",
+      "title": "GoHighLevel Sales Funnel and CRM Automation",
+      "label": "Sales system",
+      "order": 3,
+      "categories": [
+        "Funnels and CRM"
+      ],
+      "summary": "A sales system taking a prospect from first click through lead capture, CRM management, automated nurture and booking.",
+      "image": "/work/sales-funnel.webp",
+      "gallery": [],
+      "tech": [
+        "GoHighLevel"
+      ],
+      "flow": [
+        "Landing page",
+        "Lead capture",
+        "CRM",
+        "Nurture",
+        "Booking"
+      ],
+      "features": [
+        "Landing pages",
+        "Lead capture",
+        "CRM management",
+        "Automated nurturing and booking"
+      ]
+    },
+    {
+      "slug": "n8n-ai-lead-automation",
+      "title": "n8n AI Lead Automation System",
+      "label": "AI and API integration",
+      "order": 4,
+      "categories": [
+        "AI Automation"
+      ],
+      "summary": "An AI-driven workflow that processes a new lead, enriches and scores it, updates the CRM and triggers the right next action.",
+      "image": "/work/n8n-ai-leads.webp",
+      "gallery": [],
+      "tech": [
+        "n8n",
+        "AI"
+      ],
+      "flow": [
+        "New lead",
+        "Enrich",
+        "Score",
+        "Update CRM",
+        "Next action"
+      ],
+      "features": [
+        "Lead enrichment",
+        "AI scoring",
+        "CRM update",
+        "Automatic next step"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "upwork-ghl",
+      "order": 1,
+      "platform": "Upwork",
+      "name": "GoHighLevel Specialist for Funnel and CRM Automation Setup",
+      "period": "Mar 2026",
+      "image": "/reviews/ghl-specialist.webp",
+      "quote": "Great experience working with Toheeb. He set up our GoHighLevel funnel and automations smoothly and delivered quickly. Everything works well, and communication was clear throughout. Would recommend."
+    },
+    {
+      "id": "upwork-email",
+      "order": 2,
+      "platform": "Upwork",
+      "name": "Email Copywriter for Marketing Agency",
+      "period": "Jul to Aug 2024",
+      "image": "/reviews/email-copywriter.webp",
+      "quote": "Toheeb crafted an OUTSTANDING email sequence for my business opportunity list, promoting my coaching services while delivering valuable educational content. He was an absolute delight to collaborate with—highly professional, punctual, and a great communicator. Five stars without a doubt, and I look forward to working with him again!"
+    },
+    {
+      "id": "upwork-course",
+      "order": 3,
+      "platform": "Upwork",
+      "name": "Skilled Sales and Funnel Builder for Course Creators",
+      "period": "Jun 2024",
+      "image": "/reviews/course-creators.webp",
+      "quote": "Excellent work on our sales funnel! Toheeb delivered beyond expectations, increasing our conversions significantly. Highly recommend for any sales-related projects."
+    }
+  ],
+  "faqs": [
+    {
+      "order": 0,
+      "question": "I am not a technical person. Can you still help?",
+      "answer": "Yes. Tell us what is not working in your own words. We explain the options in plain language and handle the technical side."
+    },
+    {
+      "order": 1,
+      "question": "What can you build for us?",
+      "answer": "Websites and redesigns, online stores, automation and AI, funnels and CRM, email and SMS, SEO, copywriting, AI video and ongoing website care."
+    },
+    {
+      "order": 2,
+      "question": "How long does a project take?",
+      "answer": "It depends on scope. After we understand what you need, we agree a timeline with you before work starts."
+    },
+    {
+      "order": 3,
+      "question": "How is pricing decided?",
+      "answer": "We quote per project or retainer once the scope is clear. You can share a budget range in the enquiry, or skip it."
+    },
+    {
+      "order": 4,
+      "question": "Can you work with the tools we already use?",
+      "answer": "Usually, yes. We check what your tools allow through their integrations or APIs before we promise a connection."
+    },
+    {
+      "order": 5,
+      "question": "Do you offer support after launch?",
+      "answer": "Yes. Maintenance and ongoing improvement can be agreed as part of the project or as a retainer."
+    },
+    {
+      "order": 6,
+      "question": "What do you need from us to start?",
+      "answer": "A short description of your business and goal. Access to tools, content and brand assets comes after we agree the plan."
+    }
+  ],
+  "works": [
+    {
+      "id": "next-level",
+      "title": "Physical therapy website",
+      "category": "Websites",
+      "image": "/portfolio/next-level.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 1
+    },
+    {
+      "id": "renova",
+      "title": "Real estate website",
+      "category": "Websites",
+      "image": "/portfolio/renova.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 2
+    },
+    {
+      "id": "dealconnect",
+      "title": "Real estate investing platform",
+      "category": "Websites",
+      "image": "/portfolio/dealconnect.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 3
+    },
+    {
+      "id": "alexidom",
+      "title": "Coaching circle website",
+      "category": "Websites",
+      "image": "/portfolio/alexidom.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 4
+    },
+    {
+      "id": "lee-mariano",
+      "title": "Life coaching for women",
+      "category": "Websites",
+      "image": "/portfolio/lee-mariano.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 5
+    },
+    {
+      "id": "steady-sales",
+      "title": "Sales coaching website",
+      "category": "Websites",
+      "image": "/portfolio/steady-sales.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 6
+    },
+    {
+      "id": "paul-mccann",
+      "title": "Fitness coaching website",
+      "category": "Websites",
+      "image": "/portfolio/paul-mccann.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 7
+    },
+    {
+      "id": "transformative",
+      "title": "Online health programme",
+      "category": "Websites",
+      "image": "/portfolio/transformative.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 8
+    },
+    {
+      "id": "amplify-events",
+      "title": "Events page",
+      "category": "Websites",
+      "image": "/portfolio/amplify-events.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 9
+    },
+    {
+      "id": "amplify-programs",
+      "title": "Training programmes page",
+      "category": "Websites",
+      "image": "/portfolio/amplify-programs.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 10
+    },
+    {
+      "id": "joel-bauer",
+      "title": "Speaker training website",
+      "category": "Websites",
+      "image": "/portfolio/joel-bauer.webp",
+      "services": [
+        "website-development",
+        "website-care",
+        "seo-aeo",
+        "copywriting"
+      ],
+      "order": 11
+    },
+    {
+      "id": "tish",
+      "title": "Home buyer funnel",
+      "category": "Funnels",
+      "image": "/portfolio/tish.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 12
+    },
+    {
+      "id": "shelaunch",
+      "title": "Digital business programme funnel",
+      "category": "Funnels",
+      "image": "/portfolio/shelaunch.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 13
+    },
+    {
+      "id": "darius",
+      "title": "Book funnel",
+      "category": "Funnels",
+      "image": "/portfolio/darius.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 14
+    },
+    {
+      "id": "tra",
+      "title": "Tax planning funnel",
+      "category": "Funnels",
+      "image": "/portfolio/tra.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 15
+    },
+    {
+      "id": "susanne",
+      "title": "Live training registration",
+      "category": "Funnels",
+      "image": "/portfolio/susanne.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 16
+    },
+    {
+      "id": "brooke",
+      "title": "Practice blueprint funnel",
+      "category": "Funnels",
+      "image": "/portfolio/brooke.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 17
+    },
+    {
+      "id": "wedding",
+      "title": "Destination wedding funnel",
+      "category": "Funnels",
+      "image": "/portfolio/wedding.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 18
+    },
+    {
+      "id": "vernon-bond",
+      "title": "Fitness programme funnel",
+      "category": "Funnels",
+      "image": "/portfolio/vernon-bond.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 19
+    },
+    {
+      "id": "glow",
+      "title": "Waiting list page",
+      "category": "Funnels",
+      "image": "/portfolio/glow.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 20
+    },
+    {
+      "id": "flowchart",
+      "title": "Coach booking funnel map",
+      "category": "Funnels",
+      "image": "/portfolio/flowchart.webp",
+      "services": [
+        "sales-funnels-crm",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 21
+    },
+    {
+      "id": "ashante",
+      "title": "Expired listing email",
+      "category": "Email and SMS",
+      "image": "/portfolio/ashante.webp",
+      "services": [
+        "email-sms-marketing",
+        "copywriting",
+        "digital-marketing"
+      ],
+      "order": 22
+    },
+    {
+      "id": "peach",
+      "title": "Store sign-up pop-up",
+      "category": "Email and SMS",
+      "image": "/portfolio/peach.webp",
+      "services": [
+        "shopify-ecommerce",
+        "email-sms-marketing"
+      ],
+      "order": 23
+    },
+    {
+      "id": "klaviyo-list",
+      "title": "Online store email flows",
+      "category": "Email and SMS",
+      "image": "/portfolio/klaviyo-list.webp",
+      "services": [
+        "email-sms-marketing",
+        "shopify-ecommerce",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 24
+    },
+    {
+      "id": "birthday",
+      "title": "Birthday email and SMS flow",
+      "category": "Email and SMS",
+      "image": "/portfolio/birthday.webp",
+      "services": [
+        "email-sms-marketing",
+        "shopify-ecommerce",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 25
+    },
+    {
+      "id": "systeme",
+      "title": "Affiliate email campaign",
+      "category": "Email and SMS",
+      "image": "/portfolio/systeme.webp",
+      "services": [
+        "email-sms-marketing",
+        "shopify-ecommerce",
+        "digital-marketing",
+        "copywriting"
+      ],
+      "order": 26
+    },
+    {
+      "id": "before-first",
+      "title": "Balance check workflow",
+      "category": "CRM workflows",
+      "image": "/portfolio/before-first.webp",
+      "services": [
+        "sales-funnels-crm",
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 27
+    },
+    {
+      "id": "late-notices",
+      "title": "Late notice workflow",
+      "category": "CRM workflows",
+      "image": "/portfolio/late-notices.webp",
+      "services": [
+        "sales-funnels-crm",
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 28
+    },
+    {
+      "id": "collection",
+      "title": "Collection workflow",
+      "category": "CRM workflows",
+      "image": "/portfolio/collection.webp",
+      "services": [
+        "sales-funnels-crm",
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 29
+    },
+    {
+      "id": "state-a",
+      "title": "Timed notice workflow",
+      "category": "CRM workflows",
+      "image": "/portfolio/state-a.webp",
+      "services": [
+        "sales-funnels-crm",
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 30
+    },
+    {
+      "id": "mh-list",
+      "title": "Collections workflow set",
+      "category": "CRM workflows",
+      "image": "/portfolio/mh-list.webp",
+      "services": [
+        "sales-funnels-crm",
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 31
+    },
+    {
+      "id": "lead-scoring",
+      "title": "Lead scoring workflow",
+      "category": "CRM workflows",
+      "image": "/portfolio/lead-scoring.webp",
+      "services": [
+        "sales-funnels-crm",
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 32
+    },
+    {
+      "id": "zap-doc",
+      "title": "Document creation automation",
+      "category": "Automation",
+      "image": "/portfolio/zap-doc.webp",
+      "services": [
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 33
+    },
+    {
+      "id": "zap-email",
+      "title": "Folder and email automation",
+      "category": "Automation",
+      "image": "/portfolio/zap-email.webp",
+      "services": [
+        "ai-automation",
+        "ai-solutions"
+      ],
+      "order": 34
+    }
+  ],
+  "videos": [
+    {
+      "id": "tish",
+      "title": "Home buyer funnel walkthrough",
+      "src": "/video/tish-home-buyer.mp4",
+      "poster": "/video/tish-home-buyer.webp",
+      "services": [
+        "sales-funnels-crm"
+      ],
+      "order": 1
+    }
+  ],
+  "liveSites": [
+    {
+      "name": "Haamacha",
+      "note": "Coaching and speaking website",
+      "url": "https://www.haamacha.com/",
+      "order": 1
+    },
+    {
+      "name": "Built Broke AF",
+      "note": "Beauty brand course website",
+      "url": "https://www.builtbrokeaf.com/",
+      "order": 2
+    },
+    {
+      "name": "Funnel page 1",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/wgfCA2lOD5jl4yzh0U83",
+      "order": 3
+    },
+    {
+      "name": "Funnel page 2",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/XpXFU01cJIU2Y1NsnkhJ",
+      "order": 4
+    },
+    {
+      "name": "Funnel page 3",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/VhgnraeJEQwFwJpAdyq7?notrack=true",
+      "order": 5
+    },
+    {
+      "name": "Funnel page 4",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/aepFhQEDI3OZVo3xr2Gn",
+      "order": 6
+    },
+    {
+      "name": "Funnel page 5",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/WtKvUmfEXXha8K9w4SwW",
+      "order": 7
+    },
+    {
+      "name": "Funnel page 6",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/dYiwxSVSXFwrTm4Cz8Wa",
+      "order": 8
+    },
+    {
+      "name": "Funnel page 7",
+      "note": "Live preview built in GoHighLevel",
+      "url": "https://sites.leadconnectorhq.com/preview/K8hXdrQjJhbfXa0WAGwe?notrack=true",
+      "order": 9
+    }
+  ]
+}
